@@ -1,0 +1,473 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\setlength{\textwidth}{6.2in}
+\setlength{\oddsidemargin}{.15in}
+\setlength{\textheight}{8.8in}
+\setlength{\topmargin}{-.55in}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\D}{\dim_{\mathrm H}}
+\newcommand{\dyn}{\dim_{\mathrm{dyn}}}
+\newcommand{\push}{_{\!*}}
+\title{Dimension gaps beyond self-affine sponges}
+\author{Yuanhongde Wang}
+\date{Research preprint}
+\begin{document}
+\maketitle
+\begin{abstract}
+In every dimension at least three we construct expanding repellers with
+real-analytic inverse branches on which a log-periodic product law has
+Hausdorff dimension strictly above the supremum for invariant probabilities.
+The gap persists under small triangular perturbations respecting the
+symbolic projections and under couplings changing a zero-density set
+of letters almost surely. Generically in an analytic family, even the first
+coordinate projection is not the projection of any finite self-affine
+attractor. Periodic contraction rates also rule out bi-Lipschitz conjugacy
+to locally affine expanding dynamics. This answers the existence questions
+of Das and Simmons, Inventiones mathematicae 210 (2017), Questions 9.4.
+\end{abstract}
+
+\section{The question and the result}
+Das and Simmons \cite[\S9, p.~131]{DS} ask whether measures with
+scale-dependent behavior like that of their pseudo-Bernoulli measures
+are useful in a more general setting, specifically for producing expanding
+repellers with a dimension gap other than sponges. Their definition
+on p.~90 concerns the \emph{set}: a sponge is the limit set of a
+diagonal affine iterated function system (IFS). Merely writing down
+nonlinear branches would not exclude another presentation.
+
+Write $\D\mu=\inf_{\mu(B)=1}\D B$ for a probability, using Borel
+sets, and put
+\[
+ \dyn(K,T)=\sup\{\D\mu:\mu\text{ is a }T\text{-invariant
+ probability on }K\}.
+\]
+This includes nonergodic measures. An expanding repeller is understood as
+in \cite[Definition 1.1]{DS}: $T$ is defined on a neighborhood of the
+compact set $K$, $T^{-1}K=K$ there, and an iterate expands infinitesimally
+on $K$. We obtain expansion in one step.
+
+\begin{theorem}\label{main}
+For every $d\ge3$ there is a finite alphabet $E$, a continuous
+probability vector $r(t)$ on $E$ satisfying $r(\lambda t)=r(t)$
+for $t>0$ and some $\lambda>1$, and a family of expanding repellers
+$K_F\subset(0,1)^d$ with coding homeomorphisms
+$\pi_F:E^{\N}\to K_F$ conjugating the left shift to $T_F$, such that
+\begin{equation}\label{goal}
+ \dyn(K_F,T_F)<\D(\pi_F)_*\Big(\bigotimes_{n\ge1} r(n)\Big)
+ \le \D K_F .
+\end{equation}
+The family contains a relatively $C^1$-open neighborhood of an affine
+system among the triangular systems specified below. In a nonempty
+open ball of analytic first-coordinate maps with the other rows fixed
+and analytic, a residual set of members simultaneously satisfies:
+\begin{enumerate}
+\item The first-coordinate projection of $K_F$ is not the first-coordinate
+projection of the attractor of any finite IFS of contracting affine maps
+in any finite Euclidean dimension. In particular $K_F$ is not self-affine.
+\item $(K_F,T_F)$ is not bi-Lipschitz conjugate to an expanding repeller
+in any finite Euclidean dimension whose map agrees locally with affine
+maps on open neighborhoods of its points.
+\end{enumerate}
+The lower rows can be chosen to depend nontrivially on earlier variables.
+\end{theorem}
+
+Here and below residual means containing a countable intersection of
+open dense sets in the indicated ball. The law need not be changed
+as the branches vary. The usefulness of its scale dependence is measured
+by the strict inequality in \eqref{goal}, not just by nonstationarity.
+The geometric extension here differs from the random thinning of
+affine sponges and the associated inhomogeneous Mandelbrot measures
+of Barral and Brunet \cite{BB}.
+
+\section{Input and geometric setup}
+We use the following input from the \emph{construction} in
+\cite[\S8, in particular (8.5)--(8.9)]{DS}. In dimension three it gives
+a finite alphabet $E\subset A_1\times A_2\times A_3$ and a diagonal IFS
+$G$ with branches
+\[
+ G_{a,i}(x)=u_{i,a_i}+c_{i,a_i}x_i,\qquad
+ 1>c_{1,a_1}>c_{2,a_2}>c_{3,a_3}>0 .
+\]
+Within each coordinate the different letters give disjoint closed
+intervals in $(0,1)$. We use increasing similarities; the construction
+allows these. Its first coordinate has at least two used letters.
+Indeed, the type $j$ in that construction is included in each digit,
+and different types occupy disjoint subintervals. Remove unused digits.
+With $\sigma$ the shift on $\Omega=E^{\N}$ and $\pi_G$ the usual
+limit coding, there is a cycle as above for which, writing
+$\eta=\bigotimes_{n\ge1}r(n)$,
+\begin{equation}\label{input}
+ U:=\sup_{\sigma_*\nu=\nu}\D(\pi_G)_*\nu
+ \ <\ W:=\D(\pi_G)_*\eta .
+\end{equation}
+The supremum is over probabilities. More precisely, (8.8) gives the
+limiting invariant bound as the construction parameter grows; the
+periodic profile $z$ used after (8.8) gives $r(t)$ by applying the fixed
+probability-vector map there to $z(\log(t)/\gamma)$. The strict improvement
+in the proof of Theorem 2.8 gives \eqref{input} for a sufficiently large
+finite parameter. This use of a \emph{single} cycle is important.
+The correction \cite{corr} preserves Theorems 2.7, 2.8 and 2.15.
+We do not use continuity from Theorem 2.9 or the disputed upper
+bound of Theorem 2.11. For larger $d$ append singleton digits with
+progressively smaller positive contractions into $(0,1)$; at this
+stage the extra coordinates are constant on the attractor and
+\eqref{input} is unchanged.
+
+Write $Q=[0,1]^d$. We allow $C^1$ maps on a neighborhood of $Q$ of the form
+\begin{equation}\label{tri}
+ F_{a,i}(x)=f_{i,a_1\ldots a_i}(x_1,\ldots,x_i).
+\end{equation}
+Only prefixes that occur are needed. All estimates concern the
+$C^1$ norm on $Q$. Close enough to $G$, these are strict Euclidean
+contractions into the interior, with positive diagonal derivatives.
+For two letters agreeing before $i$ but differing at $i$, the two
+$i$th component ranges on $Q$ are separated by a fixed $g\in(0,1]$.
+This follows from the finite positive gaps at $G$. The maps are injective
+by successive strict monotonicity and have nonsingular derivative.
+Their cube images are disjoint by the first differing digit.
+Nested images give a homeomorphic coding, with
+$\pi_F(a\omega)=F_a(\pi_F\omega)$. On the disjoint open images of
+$\operatorname{int} Q$ take $T_F=F_a^{-1}$.
+Since $K_F=\bigcup_a F_a K_F$ and $K_F\subset\operatorname{int}Q$,
+this neighborhood gives exactly $T_F^{-1}K_F=K_F$; uniform contraction
+gives uniform expansion of the inverse.
+
+\section{A chord estimate}
+The first place where two codes separate can be different in each
+coordinate. A uniform Lipschitz estimate on a common word in the
+full alphabet would lose these differences.
+
+\begin{lemma}\label{holder}
+For every $0<\alpha<1$, on a sufficiently small neighborhood as in
+\eqref{tri}, $\pi_F\pi_G^{-1}$ and its inverse are both
+$\alpha$-H\"older, with uniform constants.
+\end{lemma}
+\begin{proof}
+Fix $m>0$ and $0<q<1$ so that on this neighborhood each diagonal
+derivative is at least $m$, and each later diagonal derivative is at
+most $q$ times any earlier one in the same branch. Bound the
+strictly lower triangular entries by $\varepsilon$ in absolute value,
+small enough that
+\[
+ b=\frac{d\varepsilon}{m(1-q)}\le g/4 .
+\]
+We may first fix $m,q,g$ with slack at $G$, then decrease the neighborhood.
+
+For distinct $\omega,\tau$ let $n_i$ be the number of initial positions
+where their first $i$ digits agree, possibly infinity. Thus $n_j\ge n_i$
+for $j<i$. Let $\Delta_i(k)$ be the absolute difference of coordinate
+$i$ at $\pi_F\sigma^k\omega,\pi_F\sigma^k\tau$. If $n_i=\infty$,
+all these differences vanish by \eqref{tri} and contraction.
+For $k<n_i$, the same row acts on the two tails at time $k+1$.
+Let $a_i(k)$ be its diagonal partial derivative averaged along the
+straight segment joining those tails. Set $R_i(0)=1$ and
+$R_i(k+1)=R_i(k)a_i(k)$. The fundamental theorem of calculus gives
+\[
+ |\Delta_i(k)-a_i(k)\Delta_i(k+1)|
+ \le \varepsilon\sum_{j<i}\Delta_j(k+1).
+\]
+In particular, for $j<i$ we have $R_i(k)/R_j(k)\le q^k$ since the
+averages use the same segment.
+
+For finite $n_i$ put $w_i(k)=R_i(k)\Delta_i(k)$ for $0\le k\le n_i$.
+Write $M=\max_{i,k}w_i(k)$ and $D=\max_i R_i(n_i)$ over these rows.
+Then
+\begin{equation}\label{inc}
+ |w_i(k)-w_i(k+1)|\le b(1-q)q^k M,
+\end{equation}
+because $R_i(k)\Delta_j(k+1)\le q^k M/m$ for each contributing
+earlier row. If $n_j=n_i$ for an earlier $j$, the $i$th digit
+need not differ at the break. We therefore use the terminal lower
+bound \emph{only} on a maximizing row for $D$. Indeed if $n_j=n_i>0$
+then $R_i(n_i)<R_j(n_j)$; for a tie at zero choose the earliest
+maximizer. Consequently on the chosen row the first $i-1$ digits
+still agree at the break and digit $i$ differs. Its terminal
+difference is at least $g$; every row has terminal difference at most one.
+
+Summing \eqref{inc} from any time to the break gives
+$M\le D+bM$, hence $M\le2D$. Summing from zero on the chosen row gives
+\begin{equation}\label{chord}
+ \tfrac12 gD\le gD-bM\le
+ \|\pi_F\omega-\pi_F\tau\|_\infty\le 2D .
+\end{equation}
+For the reference code put $D_0=\max_i\prod_{k<n_i} c_{i,\omega_{k+1,i}}$
+over finite rows, where $\omega_{k+1,i}$ denotes digit $i$ of letter $k+1$.
+The same earliest-maximizer argument gives distance in $[gD_0,D_0]$
+for $G$. By shrinking once more, all averages for digit $a_i$ lie
+between $c_{i,a_i}^{1/\alpha}$ and $c_{i,a_i}^{\alpha}$.
+Thus $D_0^{1/\alpha}\le D\le D_0^\alpha$. These inequalities and
+\eqref{chord} give both assertions.
+\end{proof}
+
+Choose $\alpha<1$ positive with $U/\alpha^2<W$.
+An $\alpha$-H\"older map increases Hausdorff dimension by a factor
+at most $1/\alpha$, by applying it to covers. For a homeomorphism
+the corresponding measure inequality follows by taking infima over
+full sets. Since coding carries all stationary probabilities onto
+all invariant probabilities, Lemma~\ref{holder} gives
+\[
+ \dyn(K_F,T_F)\le U/\alpha<\alpha W\le\D(\pi_F)_*\eta .
+\]
+This proves the uniform gap and shows in particular why one must
+control the supremum rather than compare each measure separately.
+
+
+\section{Dependent laws with the same advantage}
+The symbolic law can also be changed, even without independence
+or a fixed schedule of exceptional times. Call two laws on $\Omega$
+sparsely coupled if some joint law with these marginals satisfies
+\[
+ \frac1n\#\{j\le n:\omega_j\ne\tau_j\}\longrightarrow0
+ \quad\text{almost surely}.
+\]
+\begin{proposition}\label{sparse}
+Sparsely coupled laws have the same Hausdorff dimension under
+$\pi_G$. In particular \eqref{goal} holds throughout the same
+neighborhood with \emph{any} law sparsely coupled to $\eta$ in
+place of $\eta$.
+\end{proposition}
+\begin{proof}
+Write $\mu,\nu$ for the first and second marginals. Let $B$ be a
+Borel full set for $(\pi_G)_*\nu$ and $u=\D B$. Work in the maximum
+norm. For $0<\xi<1/2$ restrict the pairs to those with
+$\pi_G\tau\in B$ and at most $\xi n$ mismatches for every $n\ge n_0$.
+Their union over $n_0$ has full joint measure.
+
+Take a set of diameter at most $e^{-t}$ in a cover of $B$, with
+$t$ large. Put $c_+=\max c_{i,l}<1$, $c_-=\min c_{i,l}>0$, and
+$K=\lceil t/|\log c_+|\rceil\ge n_0$. Among pairs over this set
+sort by the mismatch positions up to $K$ and the first word's
+letters there. The number of classes is at most
+\[
+ \sum_{j\le\xi K}\binom Kj |E|^j
+ \le \exp(K[H(\xi)+\xi\log|E|]),
+ \qquad H(x)=-x\log x-(1-x)\log(1-x).
+\]
+Indeed the binomial weights $\xi^j(1-\xi)^{K-j}$ in this range
+are at least $\exp(-KH(\xi))$.
+
+For two pairs in a class, let $l_i$ be the common length in the first
+$i$ digits of their two \emph{second} words, capped at $K$.
+The corresponding coordinate product through $l_i$ is at most
+$e^{-t}/g$: for an early break this follows from $gD_0$ in the
+proof of Lemma~\ref{holder}, and otherwise from $c_+^K$.
+The two first words agree in those digits through $l_i$ as well.
+Their product there changes relative to the second words by a factor
+at most $c_-^{-\xi K}$, so their images have distance at most
+$g^{-1}e^{-t}c_-^{-\xi K}$. This argument also covers equal second
+words by taking all $l_i=K$.
+
+For any $v>u$, choose $\xi$ sufficiently small that
+\[
+ v-\frac{H(\xi)+\xi\log|E|+v\xi|\log c_-|}{|\log c_+|}>u .
+\]
+Thus the sum of the $v$th powers of the new diameters over each
+old cover element is bounded by a fixed constant times its scale
+$e^{-t}$ raised to an exponent strictly above $u$. Taking arbitrarily
+fine covers of arbitrarily small cost shows that the first images
+for fixed $n_0$ have zero $v$-dimensional Hausdorff measure.
+The countable union lies in a Borel set of the same zero measure
+(by taking countably many open covers of vanishing scale and cost).
+This Borel set has full first marginal image measure.
+Let $v$ decrease to $u$, take the infimum over $B$, and interchange
+the marginals. The last assertion follows by the same two H\"older
+estimates with the unchanged reference dimension $W$.
+\end{proof}
+
+For instance, start with the cycle law and at each pair of positions
+$j^2,j^2+1$ for $j\ge2$ write the same fresh fair choice of two distinct
+letters, independently for different pairs. This law is not a product
+law. It retains the original log-periodic marginals outside the modified
+positions, and the proposition proves the gap without any independence
+assumption on the modifications.
+\section{Ruling out alternative affine presentations}
+Fix the lower rows within the neighborhood, for example by adding
+small nonzero multiples of $x_{i-1}^2$ to row $i>1$. For the first
+coordinate write $h_l=f_{1,l}$, $l\in A_1$. Vary the tuple $h$ in
+a small open ball $\mathcal B$ about its affine value, using the
+maximum of the norms $\|\sum_{j\ge0}a_j x^j\|=\sum_j2^j|a_j|$
+on real power series. This is a Banach space of tuples and the norm
+controls the $C^1[0,1]$ norm. Its open ball is a Baire space.
+Write $P_h$ for the first projection. It is exactly the attractor
+of the $h_l$, since every first-coordinate sequence lifts.
+By strict interval separation at the center there are fixed
+$0<\rho_l<1$ bounding the Lipschitz constants from above with
+$\sum_l\rho_l<1$. Fix $s\in(0,1)$ with $\sum_l\rho_l^s<1$.
+
+\begin{lemma}\label{size}
+There is a constant $C$ such that each $P_h$ is covered by
+at most $C\delta^{-s}$ intervals of length $\delta$ for every
+$0<\delta<1$.
+\end{lemma}
+\begin{proof}
+Stop each word when the product of its $\rho_l$ first falls to
+at most $\delta$. Such products exceed $\delta\min_l\rho_l$, and
+the sum of their $s$th powers is at most one by successive branching.
+The corresponding intervals cover and have length at most $\delta$.
+\end{proof}
+
+\begin{lemma}\label{count}
+Fix a positive ambient dimension $e$, a positive branch count $a$,
+an integer bound $B\ge1$ on translation lengths and a bound
+$0<L<1$ on Euclidean operator norms. Consider first projections
+$P$ of the corresponding affine attractors which obey
+Lemma~\ref{size} with the same $C,s$. For $N$ with
+$N(1-s)>p:=a(e^2+e)$ the closure of the union of $P^N$
+over these projections has empty interior in $\R^N$.
+\end{lemma}
+\begin{proof}
+All attractors lie in the closed ball of radius $B/(1-L)$ by
+invariance. The projected compact sets depend Lipschitz continuously
+in Hausdorff distance on the $p$ coefficients. Indeed on that ball
+a coefficient change of size $\delta$ changes each branch by at most
+$C_1\delta$; comparing the two unions of images gives Hausdorff
+distance at most $L$ times itself plus $C_1\delta$ before projection.
+Cover the bounded parameter box by $O(\delta^{-p})$ cubes of side
+$\delta$, keeping one \emph{admissible} representative in each
+occupied cube. For each representative take the cover from
+Lemma~\ref{size} and enlarge the intervals by $O(\delta)$ on both
+sides. This covers all projections in the cube, hence their
+$N$-fold powers are covered by $O(\delta^{-sN})$ closed boxes of
+side $O(\delta)$. The finite union covers even the indicated closure.
+Its volume bound is $O(\delta^{N-p-sN})$, tending to zero.
+\end{proof}
+
+Pick infinitely many periodic first-coordinate sequences on disjoint
+shift cycles, for instance repetitions of $0^j1$, $j\ge1$, using two
+distinct letters. Denote their marked points by $z_j(h)$ and their
+positive return derivatives by $\lambda_j(h)$ (the derivative of the
+corresponding composition of contractions at its fixed point).
+For every $N$, both maps
+\[
+ h\longmapsto (z_1,\ldots,z_N),\qquad
+ h\longmapsto (\lambda_1,\ldots,\lambda_N)
+\]
+are continuous and open into $\R^N$. Continuity follows from uniform
+contraction and $C^1$ control. For openness, include all phases of
+the selected cycles. Their points are pairwise distinct by separation.
+The equations on these points are $x=h_l(y)$, where $y$ is the
+next phase. To move just the marked positions by arbitrary small
+amounts, prescribe the modified equations $x'=h'_l(y')$.
+For each letter interpolate the differences $x'-h_l(y')$ at the
+corresponding $y'$ by a polynomial to add to $h_l$. The inputs
+remain distinct, so the coefficients tend to zero by the Lagrange
+formula, as does the norm. The prescribed cycles are the actual
+ones by contraction. For derivatives, instead keep all positions
+fixed and change one derivative factor per cycle, leaving all
+others fixed. The factors are positive and the products can be varied
+independently. Polynomial interpolation of values and first derivatives
+at the distinct inputs gives arbitrarily small perturbations: the
+linear interpolation map on polynomials of degree below twice the
+number of inputs is invertible since a kernel element has that many
+zeros counted with multiplicities. Both arguments stay within any
+given neighborhood of $h$ for sufficiently small changes.
+
+The inverse image of the closed nowhere dense set in
+Lemma~\ref{count} under the position map is therefore closed and
+nowhere dense in $\mathcal B$. If $P_h$ were one of the projections,
+its marked tuple would belong to this exceptional set. Taking a
+countable union over $e,a,B$ and rational $L<1$ proves part (1).
+This rules out representations also after an invertible affine change
+of coordinates: an affine scalar observation of an attractor can be
+included by adding its coefficients to the parameter count (and
+bounding them by successive integers). The same proof works with
+$p$ increased by $e+1$; take the corresponding countable intersection.
+In particular the argument does not assume separation or any coding
+of the competing affine attractors.
+
+\section{A dynamical obstruction}
+For each nonzero polynomial with rational coefficients in the first
+$N$ return derivatives, its zero set in $\mathcal B$ is nowhere dense
+by openness of the derivative map. Avoiding these sets for all $N$
+gives, residually, an algebraically independent sequence of positive
+numbers $\lambda_j$. We show that these numbers can be read using
+distances alone and local inverse orbits.
+
+Choose one marked word, lift it letter by letter to $E$, and let $V$
+be the resulting composition of inverse branches, of word length $k$.
+At its fixed point $x$, $DV(x)$ is triangular and its largest diagonal
+entry is the chosen $\lambda_j=:\ell$, by strict domination.
+Choose $y\in K_F$ as close to $x$ as desired with a different first
+coordinate, by changing a first digit far out in its code. Then
+\begin{equation}\label{rate}
+ \lim_{n\to\infty}\|V^ny-x\|^{1/n}=\ell .
+\end{equation}
+For the lower bound, successive ratios of the nonzero first-coordinate
+differences tend to $\ell$ by the mean value theorem; take geometric
+means. For the upper bound, in a weighted maximum norm obtained by
+multiplying coordinate $i$ by $\delta^i$, all entries strictly below the
+diagonal acquire factors $\delta^{i-j}$ in column $j$. Thus the operator
+norm at $x$ is at most $\ell+\epsilon/2$ for small $\delta>0$.
+By continuity it is at most $\ell+\epsilon$ on a convex neighborhood
+of $x$. The orbit eventually stays there, proving the upper bound
+by norm equivalence and letting $\epsilon$ decrease to zero.
+
+Suppose a bi-Lipschitz conjugacy $H$ as in part (2) exists.
+Compactness gives a finite cover of the target repeller by open
+sets on which its map is affine. All the linear parts used at
+repeller points are invertible since an iterate expands there.
+Near $H(x)$ the $k$th forward iterate has a single affine expression,
+obtained by following its finite itinerary, with linear part $A$
+a product from this finite list. For $y$ sufficiently close, all
+$H(V^ny)$ lie in that neighborhood by contraction. Hence
+\[
+ H(V^ny)-H(x)=A^{-n}(H(y)-H(x)).
+\]
+By \eqref{rate} and bi-Lipschitz equivalence the $n$th-root growth
+rate on the right is $\ell$. It must be the modulus of an eigenvalue
+of $A^{-1}$: in complex Jordan coordinates a nonzero block component
+has the exponential rate of that block, polynomial factors not
+affecting the limit, and one takes the largest active rate.
+Such a modulus is algebraic over the field generated over $\mathbb Q$
+by all entries in the finite list, since both the eigenvalue and
+its complex conjugate are algebraic over this real field.
+That field has finite transcendence degree, unchanged by algebraic
+extension. It cannot account for all $\lambda_j$. This proves part (2)
+on a residual set and finishes Theorem~\ref{main}.
+
+\section{Checks and limits}
+Openness is relative to \eqref{tri}. Affine exclusion is generic, not
+asserted at the affine center. This is an existence result, not a
+dimension formula or a solution to the planar question in \cite{DS}.
+
+In Lean 4.36, \texttt{Key.lean} checks separate implications.
+\texttt{Chord.firstBreak} handles ties for ordered finite breaks.
+\texttt{Chord.ratio}, \texttt{feed} and \texttt{edge} check product
+domination and local arithmetic. \texttt{Chord.compare} proves
+\eqref{chord} given \eqref{inc}, the extrema and terminal bounds,
+requiring separation at only one maximizer.
+\texttt{Coding.gap} uses Mathlib's Hausdorff dimension, compatible
+codings, two H\"older maps and the input margin.
+\texttt{Coding.residualGap} also proves density under countably many
+open dense tests pulled back by continuous open observations.
+The formal infimum uses images of conull symbolic sets.
+For homeomorphic coding one may replace a null complement by a
+Borel null superset and transport Borel sets both ways. The spaces
+are the attractors with induced metrics.
+The geometric inputs, \eqref{input}, sparse coupling, interpolation
+and the specific affine obstructions are paper proofs.
+
+\begin{thebibliography}{9}\small\raggedright\setlength{\itemsep}{1pt}
+\bibitem{DS} T. Das and D. Simmons.
+\href{https://doi.org/10.1007/s00222-017-0725-5}{The Hausdorff and
+dynamical dimensions of self-affine sponges: a dimension gap result}.
+Invent. Math. \textbf{210} (2017), 85--134.
+\href{https://d-nb.info/1132306523/34\#page=47}{Questions 9.4, p.~131}.
+\bibitem{corr} T. Das and D. Simmons.
+\href{https://doi.org/10.1007/s00222-025-01395-0}{Correction to:
+The Hausdorff and dynamical dimensions of self-affine sponges:
+a dimension gap result}. Invent. Math. \textbf{243}, 1141--1142,
+published online 8 December 2025.
+\bibitem{BB} J. Barral and G. Brunet.
+\href{https://arxiv.org/abs/2505.11721}{Variational principles for
+Hausdorff and packing dimensions of fractal percolation on self-affine
+sponges}. arXiv:2505.11721.
+\end{thebibliography}
+\end{document}
