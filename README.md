@@ -1,5 +1,7 @@
 # Dimension gaps beyond self-affine sponges
 
+[Zenodo DOI](https://doi.org/10.5281/zenodo.25741494)
+
 **Independent preprint · 2026-12-29** · [Yuanhongde Wang](https://orcid.org/0009-0002-0915-1481) · [Paper (PDF)](paper/main.pdf) · [LaTeX](paper/main.tex)
 
 [Das–Simmons, Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47). In every dimension at least three there are real-analytic expanding repellers that are not finite self-affine attractors, with a log-periodic law of dimension strictly above the supremum over invariant probabilities. The gap survives sparse couplings and small triangular perturbations preserving symbolic projections. No general variational formula is claimed.

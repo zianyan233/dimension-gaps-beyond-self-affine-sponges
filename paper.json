@@ -28,5 +28,7 @@
       "url": "https://arxiv.org/abs/2505.11721v3"
     }
   ],
-  "scope": "[Das–Simmons, Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47). In every dimension at least three there are real-analytic expanding repellers that are not finite self-affine attractors, with a log-periodic law of dimension strictly above the supremum over invariant probabilities. The gap survives sparse couplings and small triangular perturbations preserving symbolic projections. No general variational formula is claimed."
+  "scope": "[Das–Simmons, Questions 9.4, p. 131](https://d-nb.info/1132306523/34#page=47). In every dimension at least three there are real-analytic expanding repellers that are not finite self-affine attractors, with a log-periodic law of dimension strictly above the supremum over invariant probabilities. The gap survives sparse couplings and small triangular perturbations preserving symbolic projections. No general variational formula is claimed.",
+  "doi": "10.5281/zenodo.25741494",
+  "zenodoDoi": "10.5281/zenodo.25741494"
 }
